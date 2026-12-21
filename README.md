@@ -1236,3 +1236,4 @@ covering LLMs, multimodal, speech, video, robotics and training infrastructure.
 | 2026-01-03 | [SongSage: A Large Musical Language Model with Lyric Generative Pre-training](https://arxiv.org/abs/2601.01153v1) | lyric-centric music LLM / continual pretraining on lyric corpus and instruction SFT |
 | 2026-01-02 | [EXAONE 4.0: Unified Large Language Models Integrating Non-reasoning and Reasoning Modes](https://arxiv.org/abs/2507.11407v2) | multilingual LLM / pretraining, long-context extension and reasoning post-training |
 | 2026-01-02 | [EXAONE 3.5: Series of Large Language Models for Real-world Use Cases](https://arxiv.org/abs/2412.04862v3) | bilingual LLM / two-stage pretraining and preference-aligned post-training |
+| [ReMynd](https://remyndai.com) | Desktop app that gives your computer local photographic memory for you and your AI agents; works with Claude Code, Codex, or any MCP agent. | - |
