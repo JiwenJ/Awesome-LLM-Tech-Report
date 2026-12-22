@@ -4,7 +4,7 @@
 
 [![Awesome](https://awesome.re/badge-flat2.svg)](https://awesome.re)
 [![GitHub](https://img.shields.io/badge/GitHub-JiwenJ%2FAwesome--LLM--Tech--Report-181717.svg?style=flat-square&logo=github)](https://github.com/JiwenJ/Awesome-LLM-Tech-Report)
-[![Reports](https://img.shields.io/badge/Reports-1269-b31b1b.svg?style=flat-square&logo=arxiv&logoColor=white)](./data/reports.csv)
+[![Reports](https://img.shields.io/badge/Reports-1321-b31b1b.svg?style=flat-square&logo=arxiv&logoColor=white)](./data/reports.csv)
 [![Coverage](https://img.shields.io/badge/Window-2026--01--01_to_2026--12--10-6f42c1.svg?style=flat-square&logo=bookstack&logoColor=white)](./data/reports.csv)
 
 A curated list of technical reports from large language models and foundation models,<br>
@@ -33,6 +33,7 @@ covering LLMs, multimodal, speech, video, robotics and training infrastructure.
 | 2026-12-07 | [WE-Dream: Generalizable Humanoid World-Action Models with Latent-Action Pretraining and Routed Attention](https://arxiv.org/abs/2612.10741v1) | humanoid world-action model / latent-action video pretraining and multi-task robot post-training |
 | 2026-12-07 | [Strong Post-Training from Permissive, Reasoning-Dominant, Web-Scale Pretraining](https://arxiv.org/abs/2612.10296v1) | MixtureVitae LLM suite / from-scratch pretraining, long-context extension, SFT and DPO |
 | 2026-12-06 | [Bielik 11B v3.2: Multilingual Continual Pre-training and Post-training for European Languages](https://arxiv.org/abs/2612.10041v1) | European multilingual LLM / shared 500B-token continual pretraining, instruction SFT and multi-turn GRPO |
+| 2026-12-06 | [DexWAM: Learning General Dexterous World Action Model from Egocentric Human Data](https://arxiv.org/abs/2612.09718v1) | dexterous world-action model / egocentric human pretraining and few-shot robot post-training |
 | 2026-12-05 | [Dhīr: Sovereign Compact Foundation Models Pretrained from Scratch on TPUs](https://arxiv.org/abs/2612.09052v1) | multilingual compact LLM family / from-scratch pretraining, mid-training, SFT and RL |
 | 2026-12-05 | [OmniDiMM: Bridging 1D, 2D, and 3D with Any-to-Any Multimodal Modeling](https://arxiv.org/abs/2612.09231v1) | multimodal 3D foundation model / any-to-any pretraining and task-specific LoRA adaptation |
 | 2026-12-04 | [VISAI OpenSpeech: An Encoder-Decoder ASR Model with Adjustable Inference Cost](https://arxiv.org/abs/2611.41102v2) | multilingual ASR model / from-scratch joint-view pretraining and preference fine-tuning |
@@ -70,6 +71,7 @@ covering LLMs, multimodal, speech, video, robotics and training infrastructure.
 | 2026-12-01 | [WeGen2: Native Pixel-Space Modeling for Unified Multimodal Creation](https://arxiv.org/abs/2612.01618v1) | native pixel-space multimodal MoE / progressive alignment pretraining and generation-editing SFT |
 | 2026-12-01 | [Xing-Audio4.0-ASR Technical Report](https://arxiv.org/abs/2612.01575v1) | instruction-following speech foundation model / encoder pretraining, speech-text alignment, structured SFT and RLVR |
 | 2026-12-01 | [DR Tulu 2: Scaling Simulated Environments for Deep Research Agents](https://allenai.org/papers/dr-tulu2) | deep-research agent LLM / RL-only post-training in synthesized web, science and finance environments |
+| 2026-12-01 | [Contact-WAM: Unifying Geometry and Touch in World Action Models](https://arxiv.org/abs/2612.01086v1) | visuotactile world-action model / robot mid-training, contact-focused continual training and benchmark fine-tuning |
 | 2026-12-01 | [Kairos3.2: Steerability-Centric Scaling of World-Action Pretraining for Reliable Embodied Agents](https://arxiv.org/abs/2612.00978v1) | generalist world-action foundation model / 200K-hour egocentric pretraining and multimode embodied post-training |
 | 2026-12-01 | [MolGPF: A Periodic-Table-Wide Generative Pre-trained Flow Model for 3D Molecules](https://arxiv.org/abs/2612.00782v1) | molecular foundation flow model / five-source equivariant pretraining and property-conditional LoRA adaptation |
 | 2026-12-01 | [Reciprocal World-Action Pretraining for Action-Only Control Across Embodiments](https://arxiv.org/abs/2612.00657v1) | JAM generalist world-action model / reciprocal video-action pretraining and cross-embodiment adaptation |
@@ -178,6 +180,7 @@ covering LLMs, multimodal, speech, video, robotics and training infrastructure.
 | 2026-11-06 | [M5-TTS: A Mini-Scale Multilingual and Multi-Dialect Text-to-Speech Language Model with Multi-Token Prediction](https://arxiv.org/abs/2611.10162v1) | multilingual speech LM / 400K-hour pretraining, curated continuation and GRPO |
 | 2026-11-05 | [Meituan-Robotics-0: A Vision-Language-Action Foundation Model for Desktop Manipulation](https://arxiv.org/abs/2611.08577v1) | VLA / discrete multimodal pretraining, cross-embodiment flow matching and real-world post-training |
 | 2026-11-05 | [SLA: Scaling Spatial-Language-Action Model via Continual Pre-training](https://arxiv.org/abs/2611.08373v1) | spatial VLA / cross-embodiment continual pretraining and geometry-aligned post-training |
+| 2026-11-05 | [CardioLM: A multilingual suite of small language models for the cardiology domain](https://arxiv.org/abs/2611.07940v1) | multilingual cardiology encoders / biomedical continued pretraining and named-entity fine-tuning |
 | 2026-11-05 | [Concertina: Embodying Manipulation and Cognition in One Diffusion Vision-Language Model](https://arxiv.org/abs/2611.07513v1) | diffusion VLA / multimodal pretraining, multi-embodiment action pretraining and downstream fine-tuning |
 | 2026-11-05 | [Open-HumanWAM: An Open Recipe for Scaling Human and Robot Experience for Embodied Foundation Models](https://arxiv.org/abs/2611.06817v2) | world-action foundation models / egocentric video pretraining, human–robot data scaling and robot post-training |
 | 2026-11-05 | [OpenNWM: A Generalist Navigation World Model with Latent Action Pretraining](https://arxiv.org/abs/2611.01844v2) | navigation world model / latent-action video pretraining and action-conditioned post-training |
@@ -189,6 +192,7 @@ covering LLMs, multimodal, speech, video, robotics and training infrastructure.
 | 2026-11-04 | [Spatial-UMI-Dream: Scaling World Action Models with Metric Geometry for UMI Manipulation](https://arxiv.org/abs/2611.07229v1) | spatial world-action model / RGB-D world adaptation, joint world-action pretraining and robot fine-tuning |
 | 2026-11-04 | [A 3D foundation model unifying CT interpretation and segmentation](https://arxiv.org/abs/2611.06471v1) | 3D medical VLM / modality alignment, multitask pretraining and multitask tuning |
 | 2026-11-04 | [AssameseLM-E2B: An Open-Weight Assamese Language Model for Efficient Consumer-Grade Deployment](https://arxiv.org/abs/2611.06170v1) | Assamese LLM / vocabulary expansion, LoRA continual pretraining and instruction SFT |
+| 2026-11-04 | [Adapting Qwen3 to Tajik from 0.6B to 8B: Lower Text Loss Did Not Mean Better Understanding](https://arxiv.org/abs/2611.06062v1) | Tajik Qwen3 adaptation / continual pretraining and response-only instruction tuning |
 | 2026-11-04 | [NorthCUA Technical Report: Turbocharging Computer-Use Agents through Experience at Scale](https://arxiv.org/abs/2611.02102v3) | computer-use agent model family / GUI mid-training, trajectory SFT and joint desktop-web RL |
 | 2026-11-04 | [PDRVLA: A Vision-Language-Action Model with Physical Dynamics Representations](https://arxiv.org/abs/2610.37381v3) | physics-aware VLA / physical-dynamics pretraining and action-policy learning |
 | 2026-11-04 | [Confucius4-R2T2: A Stable-Prefix Streaming ASR Model for Real Real-Time Transcription](https://arxiv.org/abs/2611.06043v1) | streaming ASR / stable-prefix SFT and GRPO |
@@ -302,6 +306,7 @@ covering LLMs, multimodal, speech, video, robotics and training infrastructure.
 | 2026-10-16 | [EdgeRock: Strong Reasoning at Constant Memory](https://arxiv.org/abs/2610.10118v2) | constant-memory multimodal reasoning model / learned fixed-size KV memory anchors converted from a source model |
 | 2026-10-16 | [MOSS-Image Technical Report](https://arxiv.org/abs/2610.23374v1) | bilingual text-to-image DiT / from-scratch pretraining for long-text rendering and layout control |
 | 2026-10-16 | [Beam Safety Technical Report](https://reflection.ai/beam-safety-report) | 501B open-weight MoE LLM / safety SFT, context-aware safety RL and multi-teacher on-policy distillation |
+| 2026-10-15 | [Pearl-Chat: Engineering a native Luganda language model from first principles in JAX and Flax NNX](https://arxiv.org/abs/2610.22529v1) | Luganda conversational LM / foundational pretraining and dialogue SFT |
 | 2026-10-15 | [HIMMEL: Hierarchical Interleaved Multi-stream Motion Encoding for Long Video Understanding](https://arxiv.org/abs/2605.08158v3) | video generation / understanding |
 | 2026-10-15 | [Frontier Pre-training at Microsoft AI](https://microsoft.ai/pdf/Frontier-Pre-training-at-Microsoft-AI.pdf) | frontier MoE base model / 50T-token pretraining, Muon, repetition-aware scaling ladders and native vision data |
 | 2026-10-15 | [VoxTurn: Answering Several Turn-Taking Questions in One Pass with One Model](https://arxiv.org/abs/2610.21150v1) | speech-language decision model / conversational-pause LoRA training and multi-question supervision |
@@ -309,6 +314,7 @@ covering LLMs, multimodal, speech, video, robotics and training infrastructure.
 | 2026-10-15 | [Hy-Memory-30B-A3B: Attributed Reinforcement Learning for Long-Term Memory Writing](https://arxiv.org/abs/2610.22196v1) | memory-writing MoE LLM / harness-native on-policy distillation, attributed chunk-level GRPO and persistent policy-written state |
 | 2026-10-15 | [Inside Step 5 Preview: Architecture and Training for Agentic Work](https://platform.stepfun.ai/blog/inside-step-5-preview) | frontier multimodal MoE LLM / deep FP8 training, sparse GQA, agentic data and long-horizon RL |
 | 2026-10-14 | [VITAL: From Visual Motion to Precise Action](https://arxiv.org/abs/2610.20604v1) | driving world-action model / visual-motion tokenization and bounded residual RL |
+| 2026-10-14 | [Qwen-MT-Lumen at WMT2026: Instruction-Specialized Translation via Quality-Aware Training and On-Policy Distillation](https://arxiv.org/abs/2610.19758v1) | multilingual translation LLM / continued pretraining, translation SFT, online RL and distillation |
 | 2026-10-14 | [Fish Audio Drama 3 Technical Report](https://arxiv.org/abs/2610.18010v2) | speech generation MoE / staged pretraining, instruction SFT and preference RL |
 | 2026-10-14 | [Generative World Simulation with DAO and JING](https://arxiv.org/abs/2610.19726v1) | interactive audiovisual world model / staged adaptation, memory and distillation |
 | 2026-10-14 | [LLM-jp-4 Technical Report](https://arxiv.org/abs/2610.19331v1) | Japanese sovereign LLM / from-scratch pretraining, long-context mid-training and SFT-DPO |
@@ -321,6 +327,7 @@ covering LLMs, multimodal, speech, video, robotics and training infrastructure.
 | 2026-10-14 | [Intern Lumina U2: A Multi-Codebook Diffusion Large Language Model for Omni-Visual Understanding and Image Generation](https://arxiv.org/abs/2610.20818v1) | unified multimodal diffusion LLM / staged visual pretraining, omni-visual mid-training and instruction SFT |
 | 2026-10-14 | [Limite 1B - Violetto: Technical Report](https://arxiv.org/abs/2611.21646v1) | math reasoning LLM / from-scratch pretraining, offline distillation, SFT, DPO and RLVR |
 | 2026-10-13 | [Kandinsky S2V 1.0: Audio-Driven Avatar Video Generation](https://arxiv.org/abs/2610.19290v1) | speech-to-video foundation models / continuous pretraining and few-step distillation |
+| 2026-10-13 | [FACT: A Multimodal Force-Action-Track Foundation Model for Human-to-Robot Dexterity](https://arxiv.org/abs/2610.19155v1) | dexterous manipulation foundation model / joint force-action pretraining and per-task adaptation |
 | 2026-10-13 | [GreenWAM: A World Foundation Model for Robotics](https://arxiv.org/abs/2610.18774v1) | robot world foundation model / cross-embodiment pretraining and policy distillation |
 | 2026-10-13 | [Agaram 2.5B: The First Tamil-First Language Model Trained from Scratch with Tool Calling. A Playbook for Under-Represented Languages](https://arxiv.org/abs/2610.18420v1) | Tamil-English LLM / budgeted from-scratch pretraining and targeted instruction tuning |
 | 2026-10-13 | [LensErase: A Foundation Model for Erase Anything](https://arxiv.org/abs/2610.18072v1) | image-erasing foundation model / 100M-pair pretraining, SFT and removal-specific RL |
@@ -328,6 +335,7 @@ covering LLMs, multimodal, speech, video, robotics and training infrastructure.
 | 2026-10-13 | [Video Prediction Policy 2: Predict Better, Act Better](https://arxiv.org/abs/2610.10270v3) | world-action robot policy / event-level video continued pretraining, planner distillation and MoT action learning |
 | 2026-10-13 | [AesCode: Aesthetic Code Generation with Decoupled Cross-Modal Rewards](https://arxiv.org/abs/2610.18860v1) | visual code-generation VLM family / teacher SFT and graph-structured multi-reward reinforcement learning |
 | 2026-10-13 | [LFM2.5-24B-A2B: Built for Fast On-Device Agents](https://www.liquid.ai/blog/lfm2-5-24b-a2b) | on-device MoE LLM / 33T-token pretraining, two-stage context extension, SFT, distillation and agentic RL |
+| 2026-10-12 | [HexaBee-4B: Six-Language Translation with Multilingual Answering and Bidirectional Supervision](https://arxiv.org/abs/2610.16361v1) | multilingual translation LLM / Wikipedia continued pretraining and two-stage bidirectional SFT |
 | 2026-10-12 | [StepAudio 3 Realtime Technical Report](https://arxiv.org/abs/2609.14005v3) | realtime audio-language foundation model / think-while-speaking duplex interaction |
 | 2026-10-12 | [Index-Translate: A Multilingual Translation Model Family -- Text, Speech, Controlled Dubbing, and Long-Document Translation](https://arxiv.org/abs/2609.40181v2) | multilingual LLM / shared translation mid-training, expert RL and multimodal distillation |
 | 2026-10-12 | [InfoVis: Unified Slide Image Generation and Editing](https://arxiv.org/abs/2610.16784v1) | unified slide image generation and editing model / continual pretraining and slide-specific SFT |
@@ -339,6 +347,7 @@ covering LLMs, multimodal, speech, video, robotics and training infrastructure.
 | 2026-10-10 | [Lingdan-V2: Large language models for clinically grounded reasoning in traditional Chinese medicine](https://arxiv.org/abs/2610.14705v1) | traditional Chinese medicine LLM family / continued pretraining, reasoning supervision and prescription-level RL |
 | 2026-10-10 | [Udgam-384M: a small on-device tool-calling model trained from scratch](https://udgamlabs.com/research/udgam-384m.pdf) | on-device tool-calling small LM / from-scratch pretraining, 4K context stage and tool-use SFT |
 | 2026-10-10 | [Kisoku 1.6B: A Solo, From-Scratch Pretrain on a Free TPU Grant](https://github.com/0arch-io/kisoku/blob/7a0e3690aa3cd14db920e9309d9103285a7e9a03/report/kisoku-report-draft.md) | small open base and chat LM / solo TPU pretraining, staged long-context extension, SFT and DPO |
+| 2026-10-09 | [Neurograf v1: An End-to-End Romanian-First Language Model Family](https://arxiv.org/abs/2610.13134v1) | Romanian-first LLM family / 131B-token pretraining and synthetic conversational SFT |
 | 2026-10-09 | [GE-Act 2.0: Pretraining and Scaling a World-Action Model for Robotic Manipulation](https://arxiv.org/abs/2609.05588v2) | robotics / world-action model pretraining and scaling |
 | 2026-10-09 | [Scaling RNA Foundation Models through Iterative Refinement](https://arxiv.org/abs/2610.13106v1) | RNA foundation model / recurrent-depth masked pretraining and task adaptation |
 | 2026-10-09 | [RLinf-USER: A Unified and Extensible System for Real-World Online Policy Learning in Embodied AI](https://arxiv.org/abs/2602.07837v5) | embodied RL / real-world training infrastructure |
@@ -371,12 +380,14 @@ covering LLMs, multimodal, speech, video, robotics and training infrastructure.
 | 2026-09-30 | [PivotOPD: Learning to Recover from Pivotal Mistakes in Multi-Turn Agents](https://arxiv.org/abs/2609.40285v1) | agentic LLM post-training / preventive and recovery distillation |
 | 2026-09-30 | [LARC: Low-Rank Adaptive Residual Connections for Learning in Frozen Models](https://arxiv.org/abs/2609.40063v1) | LLM continual adaptation / low-rank feedback memory |
 | 2026-09-30 | [EWAM: Emergent Depth-Wise Specialization in a Unified Embodied Model -- From Semantic Understanding through Visual Foresight to Action](https://arxiv.org/abs/2609.39973v1) | embodied foundation model / human-video pretraining and target-robot co-training |
+| 2026-09-30 | [QuantCode Model: Specializing Language Models for Executable Algorithmic Trading Code](https://arxiv.org/abs/2609.39420v1) | specialized code LLM / framework continued pretraining and validated request-to-code SFT |
 | 2026-09-30 | [UniWAM Technical Report: Unified Mobile Manipulation via Mixed-Stream World-Action Modeling and Manipulation Anchor Pose Supervision](https://arxiv.org/abs/2609.39388v1) | robotics / unified mobile-manipulation world-action model |
 | 2026-09-30 | [Bongard: Training Machine Intuition](https://arxiv.org/abs/2609.39111v1) | System-One language model / probabilistic decision post-training |
 | 2026-09-30 | [HELIX: Purified and Unified - Rethinking Feature Interaction and Sequence Modeling for Large-Scale Recommendation](https://arxiv.org/abs/2609.37183v2) | large-scale recommendation / unified feature and sequence scaling |
 | 2026-09-30 | [XEmbodied: A Foundation Model with Enhanced Geometric and Physical Cues for Large-Scale Embodied Environments](https://arxiv.org/abs/2604.18484v2) | embodied geometric VLM foundation model / 3D adapters, progressive domain curriculum and RL post-training |
 | 2026-09-30 | [IronMind: Scaling Humanoid Dexterous Manipulation via Camera-Space Ego-Centric Pretraining](https://arxiv.org/abs/2609.39403v1) | humanoid dexterous VLA / egocentric human-video pretraining at scale and robot post-training |
 | 2026-09-29 | [STEPQuant: When and Where Errors Matter in Delta-Rule Recurrent State Quantization](https://arxiv.org/abs/2609.38169v1) | LLM inference / delta-rule recurrent-state quantization |
+| 2026-09-29 | [MultiTalk: Scaling Full-Duplex Speech Models to Long, Multi-Party, Bilingual Conversation](https://arxiv.org/abs/2609.36903v1) | full-duplex speech model / English-Chinese continued pretraining and multi-party fine-tuning |
 | 2026-09-29 | [Tabby: An Open Pretraining Recipe for Time Series Foundation Models](https://arxiv.org/abs/2609.13956v2) | time-series foundation model / open probabilistic pretraining |
 | 2026-09-29 | [PhysWAM: Physically Consistent World Action Model for Autonomous Driving](https://arxiv.org/abs/2609.37970v1) | autonomous driving / physically consistent world-action modeling |
 | 2026-09-29 | [PolyOCR-Venus: Unified OCR Foundation Models for Text-Centric Visual Intelligence](https://arxiv.org/abs/2609.37712v1) | OCR foundation model / competence-guided RL and distillation |
@@ -387,6 +398,7 @@ covering LLMs, multimodal, speech, video, robotics and training infrastructure.
 | 2026-09-29 | [GRP v0.1 Technical Report](https://arxiv.org/abs/2609.36688v1) | generative recommendation / retrieval-ranking-reward unification |
 | 2026-09-29 | [Inference-Layer Security: Defending Against Adversarial Inference and Infrastructure Abuse](https://arxiv.org/abs/2609.38239v1) | LLM-service security infrastructure / adversarial-session detection |
 | 2026-09-29 | [Rho: A Foundation for Efficiently Adaptable VLA Models](https://arxiv.org/abs/2609.38164v1) | bimanual VLA family / multi-embodiment pretraining, embodiment midtraining and offline-online adaptation |
+| 2026-09-28 | [FLOORA: A Human-Aligned Domain-Specific Language Model for Architectural Design](https://arxiv.org/abs/2609.36064v1) | architectural layout language model / domain sequence pretraining and human-supervised adaptation |
 | 2026-09-28 | [OVD: On-policy Verbal Distillation](https://arxiv.org/abs/2601.21968v2) | reasoning distillation |
 | 2026-09-28 | [Xiaomi-OCR-0 Technical Report](https://arxiv.org/abs/2609.36136v1) | OCR VLM / automated corpus and mixed-task reinforcement learning |
 | 2026-09-28 | [LongCat-DeepResearch Technical Report](https://arxiv.org/abs/2609.36071v1) | deep-research agent / multi-agent planning and sectionwise revision |
@@ -458,6 +470,7 @@ covering LLMs, multimodal, speech, video, robotics and training infrastructure.
 | 2026-09-17 | [WeVisDoc: From Coverage to Capability for Robust End-to-End Document Parsing](https://arxiv.org/abs/2609.20423v1) | document-parsing VLM / broad-coverage SFT and residual-aware refinement |
 | 2026-09-17 | [HunyuanOCR-1.5: Making Lightweight OCR VLMs Faster and Better](https://arxiv.org/abs/2607.04884v3) | OCR-specialized VLM / capability-expansion pretraining, SFT and task-specific RL |
 | 2026-09-17 | [Walnoot 8B Technical Report](https://walnoot.ai/en/rapport) | Dutch 8B LLM / continued pretraining, instruction SFT and rejection fine-tuning |
+| 2026-09-16 | [WholeBodyWAM: Learning Whole-Body World Action Models with Scalable Motion Priors](https://arxiv.org/abs/2609.18197v1) | humanoid world-action model / language-conditioned motion pretraining and target-robot post-training |
 | 2026-09-16 | [Qwen-Music Technical Report](https://arxiv.org/abs/2607.11699v3) | audio / music generation |
 | 2026-09-16 | [PhysVGGT: Feed-Forward Dense Physical Property Estimation from A Single Image](https://arxiv.org/abs/2609.18920v1) | visual foundation model / dense physical-property adaptation |
 | 2026-09-16 | [RayOrch: Programming and Executing Lineage-Controlled Multi-Grain Dataflows for Foundation-Model Data Preparation](https://arxiv.org/abs/2609.18703v1) | foundation-model data infrastructure / lineage-preserving distributed execution |
@@ -483,6 +496,7 @@ covering LLMs, multimodal, speech, video, robotics and training infrastructure.
 | 2026-09-11 | [DiffSynth-Music: Audio-Conditioned KV-Cache Adapters for Controllable Music Generation](https://arxiv.org/abs/2609.12774v1) | music generation / audio-conditioned KV-cache adapter training |
 | 2026-09-11 | [PetitGPT: Building and Evaluating a 124.6M-Parameter Language Model](https://github.com/yangqi0/petitgpt/blob/157ef969de38167dbf0dce04e9095344a4a4b177/docs/petitgpt-v1/TECHNICAL_REPORT.md) | compact language model / two-stage pretraining, SFT and weight interpolation |
 | 2026-09-10 | [ECHELON: continuity for a model that cannot keep its context](https://github.com/echelon-project/echelon-research/blob/61e67ddae0123e94f2c9709f20175d71fa915498/THESIS.md) | agent memory / long-horizon model continuity |
+| 2026-09-10 | [SIRF: A Spec-Internalized Risk Foundation Model for Industrial Content Risk Control](https://arxiv.org/abs/2609.11752v1) | industrial content risk LLM / policy-based continued pretraining and verdict-only SFT |
 | 2026-09-10 | [VibeVoice-ASR-Streaming Technical Report](https://arxiv.org/abs/2609.02812v2) | audio / streaming LLM-based speaker-attributed ASR |
 | 2026-09-10 | [Pelican-Sim 1.0: A General World Model Simulator for Embodied Intelligence](https://arxiv.org/abs/2609.12036v1) | embodied world model / sparse MoE pretraining and rollout distillation |
 | 2026-09-10 | [Xiaomi-CocktailASR-1 Technical Report](https://arxiv.org/abs/2609.11274v1) | audio LLM / target-speaker ASR and rejection-aware supervised training |
@@ -509,7 +523,9 @@ covering LLMs, multimodal, speech, video, robotics and training infrastructure.
 | 2026-09-08 | [Palmyra x6 Technical Report: An Agentic, Tool-Use Model Post-Trained via Anchored Supervised Fine-Tuning](https://arxiv.org/abs/2608.16620v3) | agentic LLM / anchored supervised fine-tuning |
 | 2026-09-08 | [Multimodal-Multiresolution Foundation Model for Lunar Remote Sensing](https://arxiv.org/abs/2609.13283v1) | remote-sensing foundation model / multimodal lunar pretraining |
 | 2026-09-07 | [CAGE Technical Report Series](https://github.com/google/cybernetic-agent-governance-engine/blob/3a9e5b3fbd1d4fb54aa00257200b19b6b50673a9/docs/technical-report/README.md) | multi-agent governance runtime / safety verification and deployment infrastructure |
+| 2026-09-07 | [Climate-ModernBERT: Revisiting Corpus Composition for Domain-Adaptive Continued Pretraining](https://arxiv.org/abs/2609.07798v1) | climate language encoder / mixed-corpus continued pretraining and supervised benchmark adaptation |
 | 2026-09-07 | [Online Draft Co-Training for Speculative Decoding in Large-Scale, Long-Context RL Post-Training](https://arxiv.org/abs/2609.07108v1) | LLM training/inference infrastructure / speculative decoding |
+| 2026-09-07 | [CantoneseLLM v2: Reasoning in a Low-Resource Language](https://arxiv.org/abs/2609.06970v1) | Cantonese LLMs / 784M-token continued pretraining, chat-vector merging, SFT, DPO and RLVR |
 | 2026-09-07 | [EXAONE Finance 1.0: An Attention-free Time Series Foundation Model for Financial Time Series](https://arxiv.org/abs/2609.04239v2) | financial time-series foundation model / attention-free pretraining |
 | 2026-09-06 | [BinauralVAE: Spatial Audio Reconstruction For World Models](https://arxiv.org/abs/2609.06837v1) | audio world-model representation / binaural VAE training |
 | 2026-09-05 | [ENGRAFT: adding facts to a mixture-of-experts language model by gradient descent on eight rows of its n-gram memory table](https://github.com/fulvian/engraft-ngram/blob/6c32ee87ad5ba652666e17895a3f1a5479ac3380/paper/engraft.pdf) | language-model editing / explicit n-gram memory and inference-engine integration |
@@ -557,6 +573,7 @@ covering LLMs, multimodal, speech, video, robotics and training infrastructure.
 | 2026-08-25 | [Seldon: Foundation, Made Tabular.](https://www.neuralk.ai/white-paper/seldon-foundation-made-tabular) | tabular foundation model / synthetic-prior pretraining and in-context prediction |
 | 2026-08-25 | [EstLLM: Enhancing Estonian Capabilities in Multilingual LLMs via Continued Pretraining and Post-Training](https://arxiv.org/abs/2603.02041v2) | Estonian multilingual LLM / continued pretraining with replay, SFT, preference optimization and merging |
 | 2026-08-25 | [Granite 4.2 LLMs: How They're Built](https://huggingface.co/blog/ibm-granite/granite-4-2) | agentic LLM family / SFT, staged asynchronous GRPO and RLHF |
+| 2026-08-24 | [HelaBERT: Enhancing Sinhala Language Understanding with Dual Pooling Classification Head](https://arxiv.org/abs/2608.22922v1) | Sinhala encoder family / scratch masked pretraining and downstream classification fine-tuning |
 | 2026-08-24 | [Macaron-V1: Towards Open Continual Learning with Self-Improvement and Mixture-of-LoRA](https://arxiv.org/abs/2608.09819v2) | agentic LLM / Mixture-of-LoRA continual post-training |
 | 2026-08-24 | [FlatVPR: Plug-and-play Geo-linear Residual Adapter for Geometric Rectification of Foundation Model Feature Manifolds](https://arxiv.org/abs/2606.01734v2) | visual foundation model / VPR |
 | 2026-08-24 | [Towards a Densing Law for User Representation Learning at Billion-Scale Capacity](https://arxiv.org/abs/2608.23392v1) | user representation / billion-scale tokenization scaling law |
@@ -588,6 +605,7 @@ covering LLMs, multimodal, speech, video, robotics and training infrastructure.
 | 2026-08-14 | [Never the Number: Structural Abstention for AI Systems Whose Answers Are Consumed as Fact](https://arxiv.org/abs/2608.13926v1) | LLM application system / deterministic query kernel and structural abstention |
 | 2026-08-14 | [Intern-S2-Mobius: Foundation Model with Decoupled Knowledge and Reasoning](https://arxiv.org/abs/2608.14290v1) | sparse foundation LLM / shared FFN memory, from-scratch and continual pretraining, SFT and RL |
 | 2026-08-14 | [MathForm: Scaling Mathematical Autoformalization with Knowledge Retrieval and Verification-Guided Refinement](https://arxiv.org/abs/2608.14221v1) | mathematical autoformalization LLM / verified Lean-data construction, SFT and DAPO reinforcement learning |
+| 2026-08-13 | [Fine-Tuning Qwen3-27B for C-to-Rust Code Translation: A Three-Stage Curriculum of Pretraining, Debugging-Aware SFT, and Task-Specific SFT](https://arxiv.org/abs/2608.13681v1) | C-to-Rust code LLM / Rust continued pretraining, debugging SFT and translation SFT |
 | 2026-08-13 | [DREAM Technical Report](https://arxiv.org/abs/2608.09408v3) | agentic recommendation / on-policy distillation and offline RL |
 | 2026-08-13 | [TabH2O: A Unified Foundation Model for Tabular Prediction](https://arxiv.org/abs/2605.18383v2) | tabular foundation model |
 | 2026-08-13 | [AlayaWorld: Interactive Long-Horizon World Modeling - Full Technical Report (v1.1)](https://arxiv.org/abs/2608.13492v1) | world model / conditioning and memory redesign |
@@ -613,11 +631,13 @@ covering LLMs, multimodal, speech, video, robotics and training infrastructure.
 | 2026-08-10 | [Cracks in the Foundation: Seemingly Minor Architectural Choices Impact Long Context Extension](https://arxiv.org/abs/2608.10296v1) | LLM architecture / long-context extension |
 | 2026-08-10 | [An Agentic Generative Large Language Model for Treatment Planning of Colorectal Cancer](https://arxiv.org/abs/2608.09142v1) | agentic oncology LLM / 282B-token clinical pretraining, model merging, two-stage post-training and agentic RL |
 | 2026-08-09 | [Branch2Skill: Efficient Skill Evolution Through Reasoning Trees](https://arxiv.org/abs/2608.08677v1) | agent skill evolution / reasoning-tree supervision |
+| 2026-08-08 | [AraSSM: A bidirectional state-space encoder for Arabic masked language modeling](https://arxiv.org/abs/2608.08256v1) | Arabic state-space encoder / masked language pretraining and supervised NLU adaptation |
 | 2026-08-08 | [Search over the Visual World: Persistent Visual Memory, Layered Indexes, and Source-Grounded Evidence](https://arxiv.org/abs/2608.08075v1) | visual-agent infrastructure / persistent memory and grounded retrieval |
 | 2026-08-07 | [Kimi K3: Open Frontier Intelligence](https://arxiv.org/abs/2607.24653v2) | frontier multimodal LLM / pretraining and agentic RL |
 | 2026-08-07 | [Kimi K2.5: Visual Agentic Intelligence](https://arxiv.org/abs/2602.02276v2) | visual agentic intelligence |
 | 2026-08-07 | [BigBang: Pursuing Open-Ended Intelligence through Self-Evolving Synthesis of Verifiable Frontier Tasks](https://endlessfrontier.tech/assets/paper.pdf) | agentic LLM / self-evolving synthetic-data post-training |
 | 2026-08-07 | [CubicQuant: Parametric Non-Uniform Codebooks for High-Throughput LLM Inference with 1-8-Bit Weights](https://arxiv.org/abs/2608.06763v1) | LLM inference / 1-8-bit post-training weight quantization |
+| 2026-08-06 | [MetaboLLM: a metabolomics-specialized large language model for biochemical knowledge integration and predictive metabolite graph construction](https://arxiv.org/abs/2608.06253v1) | metabolomics LLM family / biochemical text continued pretraining and supervised knowledge tasks |
 | 2026-08-06 | [Controllable Clothing: Precise Labels and Generation for Virtual Try-On with Latent Diffusion Models](https://arxiv.org/abs/2608.05834v1) | image-generation foundation-model adaptation / controllable virtual try-on |
 | 2026-08-05 | [GrandCode: Achieving Grandmaster Level in Competitive Programming via Agentic Reinforcement Learning](https://arxiv.org/abs/2604.02721v3) | competitive programming agentic RL |
 | 2026-08-05 | [K-EXAONE 2.0 Technical Report](https://arxiv.org/abs/2608.04505v1) | multilingual MoE LLM / upcycled pretraining and agentic post-training |
@@ -653,6 +673,7 @@ covering LLMs, multimodal, speech, video, robotics and training infrastructure.
 | 2026-07-30 | [Qwen-UI-Agent Technical Report: Toward Next-Generation Real-World Centric Foundation GUI Agents](https://arxiv.org/abs/2607.28227v1) | GUI agent / SFT and online RL |
 | 2026-07-30 | [Echoverse: Deep, Evolving Environments for Training Computer-Use Agents at Scale](https://arxiv.org/abs/2607.28074v1) | computer-use agent / SFT and RL environments |
 | 2026-07-30 | [Frontis-MA1: Training an AI4AI Model towards Recursive Self-Improvement in Machine Learning Engineering](https://arxiv.org/abs/2607.28568v1) | agentic LLM / execution-grounded SFT and RL |
+| 2026-07-29 | [MedLLM: An Open Medical Language Model at the Sub-Billion Scale](https://arxiv.org/abs/2607.27490v1) | compact medical LLM / general pretraining, MedFineWeb continuation, supervised tuning and DPO |
 | 2026-07-29 | [Voice Memory for Agentic Speech Recognition](https://arxiv.org/abs/2607.26410v1) | agentic ASR / inference-time memory |
 | 2026-07-29 | [Pangram 4 Technical Report](https://arxiv.org/abs/2607.27183v1) | LLM safety / AI-generated-text detection |
 | 2026-07-29 | [AngelSpec: Towards Real-World High Performance Inference with Speculative Decoding](https://arxiv.org/abs/2607.25852v2) | LLM inference / speculative-drafter training |
@@ -687,6 +708,7 @@ covering LLMs, multimodal, speech, video, robotics and training infrastructure.
 | 2026-07-21 | [Mi-Memory: A Lifecycle Memory Framework for Personal AI](https://arxiv.org/abs/2607.18975v1) | agent memory / personal AI |
 | 2026-07-21 | [Generative World Renderer at the Speed of Play](https://arxiv.org/abs/2607.18703v1) | world model / real-time rendering |
 | 2026-07-21 | [HOMIE: Human-object Centric Video Personalization via Multimodal Intelligent Enhancement](https://arxiv.org/abs/2607.18217v2) | video generation / subject personalization |
+| 2026-07-20 | [StepX-Edge: An On-Device UI Vision-Language Model via Architecture-Training-Deployment Co-Design](https://arxiv.org/abs/2607.22708v1) | on-device UI VLM / alignment and multitask pretraining, staged SFT and RL |
 | 2026-07-20 | [Hy-Embodied-0.5-VLA: From Vision-Language-Action Models to a Real-World Robot Learning Stack](https://arxiv.org/abs/2606.14409v2) | robotics / VLA |
 | 2026-07-20 | [FlashMemory-DeepSeek-V4: Lightning Index Ultra-Long Context via Lookahead Sparse Attention](https://arxiv.org/abs/2606.09079v3) | long-context / sparse attention |
 | 2026-07-20 | [Surprise Forcing: What to Remember, When to Skip in Long Video Generation](https://arxiv.org/abs/2607.18436v1) | video generation / inference optimization |
@@ -718,6 +740,8 @@ covering LLMs, multimodal, speech, video, robotics and training infrastructure.
 | 2026-07-13 | [Scaling the Horizon, Not the Parameters: Reaching Trillion-Parameter Performance with a 35B Agent](https://arxiv.org/abs/2606.30616v2) | agentic LLM / SFT and on-policy distillation |
 | 2026-07-13 | [Xiaomi-Robotics-U0: Unified Embodied Synthesis with World Foundation Model](https://arxiv.org/abs/2607.11643v1) | embodied world model / multimodal generation |
 | 2026-07-13 | [Youtu-Parsing: Perception, Structuring and Recognition via High-Parallelism Decoding](https://arxiv.org/abs/2601.20430v2) | document VLM / staged training and parallel decoding |
+| 2026-07-11 | [GigaChat Audio: Time-aware Large Audio Language Model](https://arxiv.org/abs/2607.10387v1) | time-aware audio MoE LLM / multilingual audio encoder pretraining and timestamp-aware audio SFT |
+| 2026-07-11 | [GigaAM Multilingual: Foundation Model for Underrepresented Languages](https://arxiv.org/abs/2607.10371v1) | multilingual ASR foundation model / masked acoustic pretraining and five-language CTC fine-tuning |
 | 2026-07-11 | [Embodied-R1.5: Evolving Physical Intelligence via Embodied Foundation Models](https://arxiv.org/abs/2606.11324v2) | embodied foundation model / VLA |
 | 2026-07-10 | [Mach-Mind-4-Flash Technical Report](https://arxiv.org/abs/2607.09375v1) | agentic LLM / post-training |
 | 2026-07-10 | [Audar-ASR-V1: A Multilingual, Arabic-First Generative Speech Recognition Foundation Model](https://github.com/AudarAI/Audar-ASR-V1/blob/43b5d17461cd47752fe04a5b53c5e2c0adb3c030/report/Audar-ASR-V1-Technical-Report.pdf) | multilingual ASR foundation model / curriculum adaptation and preference alignment |
@@ -770,6 +794,7 @@ covering LLMs, multimodal, speech, video, robotics and training infrastructure.
 | 2026-06-27 | [SpatiO: Adaptive Test-Time Orchestration of Vision-Language Agents for Spatial Reasoning](https://arxiv.org/abs/2604.21190v3) | VLM spatial reasoning / test-time orchestration |
 | 2026-06-27 | [SamatNext v0.2-B: An Exploratory Study of RMS-Normalized Hybrid Decoders for Curriculum Retention in Small Code Models](https://arxiv.org/abs/2606.22248v2) | code model / architecture |
 | 2026-06-26 | [From General-Purpose Audio Tagging to Spatially Grounded Sound Event Localization and Detection](https://arxiv.org/abs/2606.27751v1) | audio / sound event model |
+| 2026-06-26 | [BashCoder-R1: Towards Robust and Explainable Bash Code Generation with Robustness-Aware Group Relative Policy Optimization](https://arxiv.org/abs/2606.27733v1) | code LLM / Bash continued pretraining, supervised reasoning traces and reinforcement learning |
 | 2026-06-26 | [Class-frequency Guided Noise Schedule for Diffusion Models](https://arxiv.org/abs/2606.27696v1) | diffusion / generation |
 | 2026-06-26 | [HunyuanImage 3.0 Technical Report](https://arxiv.org/abs/2509.23951v3) | image generation / multimodal foundation model |
 | 2026-06-26 | [ELF: Embedded Language Flows](https://arxiv.org/abs/2605.10938v2) | continuous diffusion language model / progressive distillation |
@@ -798,11 +823,14 @@ covering LLMs, multimodal, speech, video, robotics and training infrastructure.
 | 2026-06-22 | [Dropstone 1.6: Technical Report](https://blankline.org/research/dropstone-1-6-technical-report) | agent runtime / model routing and serving |
 | 2026-06-22 | [Teaching Diffusion to Speculate Left-to-Right](https://arxiv.org/abs/2606.11552v2) | diffusion language model / speculative decoding |
 | 2026-06-21 | [Isabel-50M: A Tiny Language Model Trained From Scratch for the Edge](https://huggingface.co/MaliosDark/Isabel-50M/blob/26de3c53f9586d14f5c8d64291762e2abe03635c/PAPER.md) | compact language model / from-scratch pretraining and benchmark-format fine-tuning |
+| 2026-06-21 | [moBERTo: A Modern Encoder for Portuguese via Continued Pretraining of ModernBERT](https://arxiv.org/abs/2606.22722v1) | Portuguese encoder / ModernBERT continual pretraining, context extension and supervised task fine-tuning |
 | 2026-06-18 | [Vesta: A Generalist Embodied Reasoning Model](https://arxiv.org/abs/2606.20905v1) | embodied reasoning / foundation model |
 | 2026-06-18 | [World Engine: Towards the Era of Post-Training for Autonomous Driving](https://arxiv.org/abs/2606.19836v1) | autonomous driving / post-training |
 | 2026-06-18 | [NIM4-ASR: Towards Efficient, Robust, and Customizable Real-Time LLM-Based ASR](https://arxiv.org/abs/2604.18105v2) | LLM-based speech recognition model / redesigned pretraining, iterative asynchronous SFT and ASR-specialized RL |
+| 2026-06-17 | [Dango: A Strictly L1-Only Large Language Model for Studying Second Language Acquisition](https://arxiv.org/abs/2606.19170v1) | Japanese-first LLM / 100B-token pretraining and staged second-language adaptation |
 | 2026-06-17 | [Qwen-RobotManip Technical Report: Alignment Unlocks Scale for Robotic Manipulation Foundation Models](https://arxiv.org/abs/2606.17846v2) | robotics / VLA |
 | 2026-06-17 | [Qwen-RobotWorld Technical Report: Unifying Embodied World Modeling through Language-Conditioned Video Generation](https://arxiv.org/abs/2606.17030v3) | embodied world model / VLA |
+| 2026-06-16 | [How to Train a Real-World Silicon Concierge? Internalizing Complex Business Workflow to Only OneModel](https://arxiv.org/abs/2608.20350v1) | enterprise workflow LLM / business knowledge continued pretraining, logic SFT and alignment |
 | 2026-06-16 | [Looped World Models](https://arxiv.org/abs/2606.18208v1) | world model / generative model |
 | 2026-06-16 | [Beyond the Sampled Token: Preserving Candidate Support in RLVR](https://arxiv.org/abs/2510.14807v3) | LLM reasoning / RLVR |
 | 2026-06-16 | [SubQ-1.1-Small Technical Report](https://subq.ai/docs/subq-1-1-small-model-card.pdf) | long-context / sparse attention |
@@ -828,6 +856,7 @@ covering LLMs, multimodal, speech, video, robotics and training infrastructure.
 | 2026-06-11 | [Brick: Spatial Capability Routing for the Mixture-of-Models (MoM) Paradigm](https://arxiv.org/abs/2606.13241v1) | Mixture-of-Models routing |
 | 2026-06-11 | [Scaling Inherently Interpretable Language Models](https://www.guidelabs.ai/papers/scaling-inherently-interpretable-language-models/) | interpretable LLM / concept-supervised pretraining |
 | 2026-06-11 | [Compressing Image Style Training into a Single Model Forward](https://arxiv.org/abs/2606.13809v1) | image foundation-model adaptation / amortized image-to-LoRA weight prediction |
+| 2026-06-10 | [MentalMARBERT: Domain-Adaptive Pre-training and Two-Stage Fine-Tuning for Arabic Mental Health Disorders Detection](https://arxiv.org/abs/2606.12649v1) | Arabic domain encoder / domain and task adaptive masked pretraining followed by supervised classification |
 | 2026-06-10 | [Pythagoras-Prover: Advancing Efficient Formal Proving via Augmented Lean Formalisation](https://arxiv.org/abs/2606.12594v1) | formal proving / reasoning |
 | 2026-06-10 | [InternVideo3: Agentify Foundation Models with Multimodal Contextual Reasoning](https://arxiv.org/abs/2606.12195v1) | video multimodal foundation model / long-context SFT and agentic post-training |
 | 2026-06-10 | [Apertus LLM Family Expansion via Distillation and Quantization](https://arxiv.org/abs/2605.29128v2) | open compact LLM family / pretraining distillation, SFT-DPO and quantization-aware recovery |
@@ -837,6 +866,7 @@ covering LLMs, multimodal, speech, video, robotics and training infrastructure.
 | 2026-06-09 | [Stop Early, Spend Less: Hidden-State Probes as a Practical Recipe for Streaming Moderation of LLM Outputs](https://arxiv.org/abs/2606.10487v1) | LLM safety / streaming moderation |
 | 2026-06-09 | [When Generic Prompt Improvements Hurt: Evaluation-Driven Iteration for LLM Applications](https://arxiv.org/abs/2601.22025v2) | LLM app evaluation |
 | 2026-06-07 | [Aperon Technical Report: Hierarchical No-Pointer Tangent-Local Search for High-Dimensional Approximate Nearest Neighbors](https://arxiv.org/abs/2606.08813v1) | vector memory / retrieval infrastructure |
+| 2026-06-07 | [Ishigaki-IDS: An Open-Weight Verifier-Aware Model for Information Delivery Specification Drafting in Building Information Modeling](https://arxiv.org/abs/2606.08545v1) | building information specification LLMs / domain continued pretraining, supervised tuning and verifiable RL |
 | 2026-06-05 | [How Much Dense Attention is Necessary? Oracle-Guided Sparse Prefill for Full/GQA Layers in Hybrid Long-Context Models](https://arxiv.org/abs/2606.07703v1) | long-context / sparse attention |
 | 2026-06-05 | [DuMate-DeepResearch: An Auditable Multi-Agent System with Recursive Search and Rubric-Grounded Reasoning](https://arxiv.org/abs/2606.07299v1) | agent / deep research |
 | 2026-06-05 | [VoxCPM2 Technical Report](https://arxiv.org/abs/2606.06928v1) | audio / speech model |
@@ -845,12 +875,14 @@ covering LLMs, multimodal, speech, video, robotics and training infrastructure.
 | 2026-06-04 | [F3-Tokenizer: Taming Audio Autoencoder Latents for Understanding and Generation](https://arxiv.org/abs/2606.06357v1) | audio tokenizer |
 | 2026-06-04 | [OneReason Technical Report](https://arxiv.org/abs/2606.06260v1) | recommendation / reasoning |
 | 2026-06-04 | [Language Modeling Materializes a World Model of Protein Biology](https://www.biorxiv.org/content/10.64898/2026.06.03.729735v1) | ESM Cambrian and ESMFold2 / protein-language pretraining, structure-model training and biological representation analysis |
+| 2026-06-04 | [UNIVID: Unified Vision-Language Model for Video Moderation](https://arxiv.org/abs/2606.05748v1) | video moderation VLM / projector pretraining, instruction tuning and continued caption fine-tuning |
 | 2026-06-03 | [vLLM Semantic Router: Signal Driven Decision Routing for Mixture-of-Modality Models](https://arxiv.org/abs/2603.04444v4) | LLM routing / inference |
 | 2026-06-02 | [HRNN: A Hybrid Graph Index for Approximate Reverse k-Nearest Neighbor Search on High-Dimensional Vectors](https://arxiv.org/abs/2606.03225v1) | retrieval / vector search infrastructure |
 | 2026-06-02 | [MAI-Thinking-1: Building a Hill-Climbing Machine](https://microsoft.ai/pdf/mai-thinking-1.pdf) | frontier reasoning LLM / scaling-ladder pretraining and RL post-training |
 | 2026-06-02 | [SoulX-Transcriber: A Robust End-to-End Framework for Multi-Speaker Speech Transcription](https://arxiv.org/abs/2606.02400v2) | audio / speech model |
 | 2026-06-02 | [PaddleOCR-VL-1.6: Expanding the Frontier of Document Parsing with Under-Optimized Region Refinement and Progressive Post-Training](https://arxiv.org/abs/2606.03264v1) | document-parsing VLM / region-aware data curation, continued pretraining, SFT and GRPO |
 | 2026-06-01 | [MOSS-Video-Preview: Toward Real-Time Video Understanding via Cross-Attention](https://arxiv.org/abs/2606.07639v1) | streaming video VLM / visual alignment pretraining, temporal training and offline-to-real-time SFT |
+| 2026-06-01 | [PortBERT: Navigating the Depths of Portuguese Language Models](https://arxiv.org/abs/2606.02100v1) | Portuguese language encoders / matched base and large pretraining and supervised task adaptation |
 | 2026-06-01 | [Qwen-VLA: Unifying Vision-Language-Action Modeling across Tasks, Environments, and Robot Embodiments](https://arxiv.org/abs/2605.30280v2) | robotics / VLA |
 | 2026-06-01 | [Galaxea G0.5 Technical Report](https://opengalaxea.github.io/G05/Galaxea_G0_5.pdf) | robotics VLA / cross-embodiment autoregressive pretraining |
 | 2026-06-01 | [Wall-OSS-0.5 Technical Report](https://arxiv.org/abs/2605.30877v2) | robotics / VLA |
@@ -878,6 +910,8 @@ covering LLMs, multimodal, speech, video, robotics and training infrastructure.
 | 2026-05-27 | [Reflective Dialogue between Teacher and Solver Agents for Video Question Answering](https://arxiv.org/abs/2605.27885v1) | video QA / VLM adaptation |
 | 2026-05-26 | [Darwin Mobile Agent: A Roadmap for Self-Evolution](https://arxiv.org/abs/2606.20622v1) | GUI agent / self-evolution |
 | 2026-05-26 | [Laguna M.1/XS.2 Technical Report](https://arxiv.org/abs/2605.27605v1) | agent / deep research |
+| 2026-05-26 | [MobileMoE: Scaling On-Device Mixture of Experts](https://arxiv.org/abs/2605.27358v1) | on-device MoE LLM family / 6T-token pretraining, 500B-token mid-training, instruction SFT and INT4 QAT |
+| 2026-05-26 | [MuChator: Enabling Active Music Discovery via Conversational Music LLMs in Douyin Music](https://arxiv.org/abs/2605.27103v1) | conversational music LLM / music knowledge pretraining, recommendation SFT and RL |
 | 2026-05-26 | [FTibSuite: A Comprehensive Resource Suite for Tibetan Vision-Language Modeling](https://arxiv.org/abs/2605.26601v1) | Tibetan vision-language model / text continual pretraining, caption alignment and multimodal instruction tuning |
 | 2026-05-26 | [LongCat-Video-Avatar 1.5 Technical Report](https://arxiv.org/abs/2605.26486v1) | audio-driven video generation |
 | 2026-05-26 | [Generalized Range Filtering Approximate Nearest Neighbor Search: Containment and Overlap [Technical Report]](https://arxiv.org/abs/2605.26474v1) | retrieval / filtered ANN infrastructure |
@@ -904,6 +938,7 @@ covering LLMs, multimodal, speech, video, robotics and training infrastructure.
 | 2026-05-20 | [Lens: Rethinking Training Efficiency for Foundational Text-to-Image Models](https://arxiv.org/abs/2605.21573v1) | text-to-image foundation model / staged pretraining, rubric-based RL and few-step distillation |
 | 2026-05-19 | [Mega-ASR: Towards In-the-wild^2 Speech Recognition via Scaling up Real-world Acoustic Simulation](https://arxiv.org/abs/2605.19833v1) | audio / robust ASR post-training |
 | 2026-05-19 | [DeepLens Diagnosis Agent: Agentic Workflow Design Lets a Small Reasoning Model Compete with Frontier LLMs](https://arxiv.org/abs/2607.22555v1) | medical LLM agent / RAG workflow |
+| 2026-05-19 | [m3BERT: A Modern, Multi-lingual, Matryoshka Bidirectional Encoder](https://arxiv.org/abs/2605.19568v1) | multilingual encoder / staged masked pretraining and multiscale supervised fine-tuning |
 | 2026-05-19 | [HoloMotion-1 Technical Report](https://arxiv.org/abs/2605.15336v2) | robotics / VLA |
 | 2026-05-19 | [Motif-Video 2B: Technical Report](https://arxiv.org/abs/2604.16503v2) | video generation / understanding |
 | 2026-05-19 | [TorchUMM: A Unified Multimodal Model Codebase for Evaluation, Analysis, and Post-training](https://arxiv.org/abs/2604.10784v2) | multimodal / post-training |
@@ -952,6 +987,7 @@ covering LLMs, multimodal, speech, video, robotics and training infrastructure.
 | 2026-05-07 | [Sparkle: Realizing Lively Instruction-Guided Video Background Replacement via Decoupled Guidance](https://arxiv.org/abs/2605.06535v1) | video background replacement |
 | 2026-05-07 | [A Case-Driven Multi-Agent Framework for E-Commerce Search Relevance](https://arxiv.org/abs/2605.05991v1) | e-commerce search agent |
 | 2026-05-07 | [Low-Latency Out-of-Core ANN Search in High-Dimensional Space](https://arxiv.org/abs/2605.05787v1) | retrieval / vector search infrastructure |
+| 2026-05-07 | [X-Voice: Enabling Everyone to Speak 30 Languages via Zero-Shot Cross-Lingual Voice Cloning](https://arxiv.org/abs/2605.05611v1) | multilingual TTS / acoustic foundation training and synthetic-prompt SFT |
 | 2026-05-06 | [ZAYA1-8B Technical Report](https://arxiv.org/abs/2605.05365v1) | code / software agent |
 | 2026-05-06 | [Storage Is Not Memory: A Retrieval-Centered Architecture for Agent Recall](https://arxiv.org/abs/2605.04897v1) | agent memory |
 | 2026-05-06 | [InSpatio-WorldFM: An Open-Source Real-Time Generative Frame Model](https://arxiv.org/abs/2603.11911v3) | world model / generative frame model |
@@ -964,6 +1000,7 @@ covering LLMs, multimodal, speech, video, robotics and training infrastructure.
 | 2026-05-04 | [ARIS: Autonomous Research via Adversarial Multi-Agent Collaboration](https://arxiv.org/abs/2605.03042v1) | autonomous research agent |
 | 2026-05-04 | [Mamoda2.5: Enhancing Unified Multimodal Model with DiT-MoE](https://arxiv.org/abs/2605.02641v1) | unified multimodal / video generation |
 | 2026-05-01 | [Agent Brain: A Biologically Inspired Memory System for Autonomous AI Agents in Property Management](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=6575360) | agent memory / retrieval and consolidation |
+| 2026-05-01 | [Teaching LLMs Brazilian Healthcare: Injecting Knowledge from Official Clinical Guidelines](https://arxiv.org/abs/2605.01077v1) | Brazilian Portuguese medical LLM / guideline-based continual pretraining and alternative GRPO or SFT adaptation |
 | 2026-05-01 | [MedGemma 1.5 Technical Report](https://arxiv.org/abs/2604.05081v2) | multimodal / VLM |
 | 2026-05-01 | [GaMMA: Towards Joint Global-Temporal Music Understanding in Large Multimodal Models](https://arxiv.org/abs/2605.00371v1) | music understanding multimodal LLM / progressive pretraining, SFT and RL with mixture of audio encoders |
 | 2026-05-01 | [MOSS-Music Technical Report](https://github.com/OpenMOSS/MOSS-Music/blob/96ca3a517782a970d77ef11c9e1b11b7aa9d88ac/README.md) | music understanding model / time-aware continual pretraining, music instruction SFT and reasoning tuning |
@@ -1025,11 +1062,13 @@ covering LLMs, multimodal, speech, video, robotics and training infrastructure.
 | 2026-04-14 | [Olmo 3](https://arxiv.org/abs/2512.13961v2) | fully open LLM / staged pretraining, long-context extension and SFT-DPO-RL |
 | 2026-04-13 | [SHARE: Social-Humanities AI for Research and Education](https://arxiv.org/abs/2604.11152v1) | domain / social-science LLM |
 | 2026-04-13 | [DeepFleet: Multi-Agent Foundation Models for Mobile Robots](https://arxiv.org/abs/2508.08574v3) | robotics / multi-agent foundation model |
+| 2026-04-13 | [Efficient Training for Cross-lingual Speech Language Models](https://arxiv.org/abs/2604.11096v1) | cross-lingual speech LLM / speech-text continued pretraining and conversational SFT |
 | 2026-04-13 | [INSPATIO-WORLD: A Real-Time 4D World Simulator via Spatiotemporal Autoregressive Modeling](https://arxiv.org/abs/2604.07209v2) | interactive world model / video generation |
 | 2026-04-13 | [Audio Flamingo Next: Next-Generation Open Audio-Language Models for Speech, Sound, and Music](https://arxiv.org/abs/2604.10905v1) | audio-language model / curriculum pre-, mid- and post-training |
 | 2026-04-12 | [Advancing Polish Language Modeling through Tokenizer Optimization in the Bielik v3 7B and 11B Series](https://arxiv.org/abs/2604.10799v1) | Polish LLM / tokenizer replacement, FOCUS embedding init, multi-stage pretraining and SFT-DPO-GRPO |
 | 2026-04-10 | [WisdomInterrogatory (LuWen): An Open-Source Legal Large Language Model Technical Report](https://arxiv.org/abs/2604.06737v2) | domain / security / legal LLM |
 | 2026-04-10 | [RightNow-Arabic-0.5B-Turbo: An Open Sub-1B Arabic Language Model via Vocabulary Injection and Edge-First Deployment](https://arxiv.org/abs/2605.28827v1) | compact Arabic LLM / vocabulary injection, continued pretraining, SFT, DPO and checkpoint merging |
+| 2026-04-09 | [Soro: A Lightweight Foundation Model and Chatbot for Tajik](https://arxiv.org/abs/2605.27379v1) | Tajik chatbot family / 1.9B-token continual pretraining, instruction tuning and merging |
 | 2026-04-09 | [EXAONE 4.5 Technical Report](https://arxiv.org/abs/2604.08644v1) | multimodal / VLM |
 | 2026-04-09 | [Externalization in LLM Agents: A Unified Review of Memory, Skills, Protocols and Harness Engineering](https://arxiv.org/abs/2604.08224v1) | LLM agent memory / skills |
 | 2026-04-09 | [PASK: Toward Intent-Aware Proactive Agents with Long-Term Memory](https://arxiv.org/abs/2604.08000v1) | proactive agents / memory |
@@ -1068,6 +1107,8 @@ covering LLMs, multimodal, speech, video, robotics and training infrastructure.
 | 2026-03-29 | [KAT-Coder-V2 Technical Report](https://arxiv.org/abs/2603.27703v1) | code / software agent |
 | 2026-03-29 | [LongCat-Next: Lexicalizing Modalities as Discrete Tokens](https://arxiv.org/abs/2603.27538v1) | multimodal tokenization |
 | 2026-03-29 | [Building a Turkish Large Language Model via Continual Pre-Training and Parameter-Efficient Adaptation](https://aclanthology.org/2026.sigturk-1.17/) | Turkish LLM / continual pretraining, LoRA instruction tuning and model merging |
+| 2026-03-29 | [MaiBERT: A Pre-training Corpus and Language Model for Low-Resourced Maithili Language](https://aclanthology.org/2026.loreslm-1.38/) | Maithili language encoder / masked language pretraining and supervised text classification |
+| 2026-03-29 | [NE-BERT: A Multilingual Language Model for Nine Northeast Indian Languages](https://aclanthology.org/2026.loreslm-1.1/) | multilingual encoder / masked language pretraining and supervised tagging adaptation |
 | 2026-03-28 | [Falcon Perception](https://arxiv.org/abs/2603.27365v1) | multimodal perception / detection segmentation and OCR |
 | 2026-03-28 | [daVinci-LLM:Towards the Science of Pretraining](https://arxiv.org/abs/2603.27164v1) | fully open 3B LLM / from-scratch 8T-token pretraining with two-stage adaptive curriculum |
 | 2026-03-27 | [AMALIA Technical Report: A Fully Open Source Large Language Model for European Portuguese](https://arxiv.org/abs/2603.26511v1) | LLM training / alignment |
@@ -1078,6 +1119,7 @@ covering LLMs, multimodal, speech, video, robotics and training infrastructure.
 | 2026-03-24 | [Mi:dm K 2.5 Pro](https://arxiv.org/abs/2603.18788v2) | Korean enterprise reasoning LLM / depth-upscaled pretraining, 128K context extension, reasoning SFT and async RL |
 | 2026-03-23 | [Early Discoveries of Algorithmist I: Promise of Provable Algorithm Synthesis at Scale](https://arxiv.org/abs/2603.22363v1) | research agent / algorithm synthesis |
 | 2026-03-23 | [AngelSlim: A more accessible, comprehensive, and efficient toolkit for large model compression](https://arxiv.org/abs/2602.21233v3) | audio / speech model |
+| 2026-03-22 | [SleepVLM: Explainable and Rule-Grounded Sleep Staging via a Vision-Language Model](https://arxiv.org/abs/2603.26738v1) | sleep-staging vision-language model / waveform pretraining, rule-grounded SFT and rejection sampling |
 | 2026-03-22 | [Nemotron-Cascade 2: Post-Training LLMs with Cascade RL and Multi-Domain On-Policy Distillation](https://arxiv.org/abs/2603.19220v2) | agentic LLM / post-training |
 | 2026-03-22 | [Causal World Modeling for Robot Control](https://arxiv.org/abs/2601.21998v2) | video-action world model / robot control |
 | 2026-03-22 | [LongCat-Flash-Prover: Advancing Native Formal Reasoning via Agentic Tool-Integrated Reinforcement Learning](https://arxiv.org/abs/2603.21065v1) | formal-reasoning 560B MoE LLM / hybrid-expert trajectory synthesis, iterative SFT and HisPO agentic RL |
@@ -1102,7 +1144,9 @@ covering LLMs, multimodal, speech, video, robotics and training infrastructure.
 | 2026-03-18 | [Ruyi2.5 Technical Report](https://arxiv.org/abs/2603.17311v1) | multimodal / VLM |
 | 2026-03-18 | [A Multimodal Large Language Model for Japanese Chart and Table Understanding](https://jp.ricoh.com/-/Media/Ricoh/Sites/jp_ricoh/technology/techreport/48/pdf/RTR48a06.pdf) | Japanese document LMM / synthetic chart-table data and three-stage multimodal adaptation |
 | 2026-03-17 | [IQuest-Coder-V1 Technical Report](https://arxiv.org/abs/2603.16733v1) | code / software agent |
+| 2026-03-17 | [ExpressMind: A Multimodal Pretrained Large Language Model for Expressway Operation](https://arxiv.org/abs/2603.16495v1) | expressway multimodal LLM / domain pretraining and response-masked full-parameter SFT |
 | 2026-03-17 | [Fanar 2.0: Arabic Generative AI Stack](https://arxiv.org/abs/2603.16397v1) | Arabic-centric LLM and multimodal stack / recipe-based continual pretraining, SFT, context adaptation and DPO |
+| 2026-03-17 | [NeuronSpark: A Spiking Neural Network Language Model with Selective State Space Dynamics](https://arxiv.org/abs/2603.16148v1) | spiking language model / autoregressive pretraining and conversational SFT |
 | 2026-03-16 | [Attention Residuals](https://arxiv.org/abs/2603.15031v1) | attention architecture |
 | 2026-03-16 | [Chart-R1: Chain-of-Thought Supervision and Reinforcement for Advanced Chart Reasoner](https://arxiv.org/abs/2507.15509v3) | chart reasoning / VLM |
 | 2026-03-16 | [GLM-OCR Technical Report](https://arxiv.org/abs/2603.10910v2) | OCR / document understanding |
@@ -1118,6 +1162,8 @@ covering LLMs, multimodal, speech, video, robotics and training infrastructure.
 | 2026-03-12 | [OmniStream: Mastering Perception, Reconstruction and Action in Continuous Streams](https://arxiv.org/abs/2603.12265v1) | continuous-stream multimodal model |
 | 2026-03-12 | [Tiny Aya: Bridging Scale and Multilingual Depth](https://arxiv.org/abs/2603.11510v1) | multilingual LLM / from-scratch pretraining and regional post-training |
 | 2026-03-12 | [$Ψ_0$: An Open Foundation Model Towards Universal Humanoid Loco-Manipulation](https://arxiv.org/abs/2603.12263v1) | humanoid foundation policy / egocentric human-video pretraining and humanoid action-expert post-training |
+| 2026-03-11 | [Continued Pretraining for Low-Resource Swahili ASR: Achieving State-of-the-Art Performance with Minimal Labeled Data](https://arxiv.org/abs/2603.11378v1) | Swahili ASR model / pseudo-labeled continued pretraining and labeled speech fine-tuning |
+| 2026-03-11 | [Uni-ASR: Unified LLM-Based Architecture for Non-Streaming and Streaming Automatic Speech Recognition](https://arxiv.org/abs/2603.11123v1) | Chinese-English speech LLM / audio encoder adaptation and five-stage supervised fine-tuning |
 | 2026-03-11 | [FireRedASR2S: A State-of-the-Art Industrial-Grade All-in-One Automatic Speech Recognition System](https://arxiv.org/abs/2603.10420v1) | audio / speech model |
 | 2026-03-11 | [Fish Audio S2 Technical Report](https://arxiv.org/abs/2603.08823v2) | audio / speech model |
 | 2026-03-11 | [Qianfan-OCR: A Unified End-to-End Model for Document Intelligence](https://arxiv.org/abs/2603.13398v1) | document-intelligence VLM / OCR-centric pretraining and layout-reasoning SFT |
@@ -1167,6 +1213,7 @@ covering LLMs, multimodal, speech, video, robotics and training infrastructure.
 | 2026-02-17 | [Language and Geometry Grounded Sparse Voxel Representations for Holistic Scene Understanding](https://arxiv.org/abs/2602.15734v1) | 3D scene understanding |
 | 2026-02-17 | [LuxMT Technical Report](https://arxiv.org/abs/2602.15506v1) | domain / multilingual LLM |
 | 2026-02-17 | [World Action Models are Zero-shot Policies](https://arxiv.org/abs/2602.15922v1) | robot world-action foundation model / video-action pretraining and task-specific post-training |
+| 2026-02-16 | [How to Train Your Long-Context Visual Document Model](https://arxiv.org/abs/2602.15257v1) | long-context document VLM / multimodal continued pretraining and document instruction tuning |
 | 2026-02-16 | [Image Generation with a Sphere Encoder](https://arxiv.org/abs/2602.15030v1) | image generation |
 | 2026-02-16 | [PAct: Part-Decomposed Single-View Articulated Object Generation](https://arxiv.org/abs/2602.14965v1) | articulated object generation |
 | 2026-02-16 | [EmbeWebAgent: Embedding Web Agents into Any Customized UI](https://arxiv.org/abs/2602.14865v1) | web agent / GUI agent |
@@ -1182,6 +1229,7 @@ covering LLMs, multimodal, speech, video, robotics and training infrastructure.
 | 2026-02-12 | [LDA-1B: Scaling Latent Dynamics Action Model via Universal Embodied Data Ingestion](https://arxiv.org/abs/2602.12215v1) | embodied action model / latent dynamics pretraining and target-robot fine-tuning |
 | 2026-02-12 | [DeepSight: An All-in-One LM Safety Toolkit](https://arxiv.org/abs/2602.12092v1) | LM safety toolkit |
 | 2026-02-12 | [HoloBrain-0 Technical Report](https://arxiv.org/abs/2602.12062v1) | robotics / VLA |
+| 2026-02-12 | [Scaling Model and Data for Multilingual Machine Translation with Open Large Language Models](https://arxiv.org/abs/2602.11961v1) | multilingual translation LLMs / monolingual and parallel continual pretraining followed by translation SFT |
 | 2026-02-12 | [ABot-N0: Technical Report on the VLA Foundation Model for Versatile Embodied Navigation](https://arxiv.org/abs/2602.11598v1) | robotics / VLA |
 | 2026-02-12 | [MOSS-Audio-Tokenizer: Scaling Audio Tokenizers for Future Audio Foundation Models](https://arxiv.org/abs/2602.10934v2) | audio tokenizer / foundation-model infrastructure |
 | 2026-02-12 | [Singpath-VL Technical Report](https://arxiv.org/abs/2602.09523v2) | multimodal / VLM |
@@ -1240,6 +1288,7 @@ covering LLMs, multimodal, speech, video, robotics and training infrastructure.
 | 2026-01-21 | [Human detectors are surprisingly powerful reward models](https://arxiv.org/abs/2601.14037v2) | video generation / reward modeling |
 | 2026-01-20 | [RoboBrain 2.5: Depth in Sight, Time in Mind](https://arxiv.org/abs/2601.14352v1) | robotics / VLA |
 | 2026-01-20 | [Fun-Audio-Chat Technical Report](https://arxiv.org/abs/2512.20156v4) | audio / speech model |
+| 2026-01-20 | [LightOnOCR: A 1B End-to-End Multilingual Vision-Language Model for State-of-the-Art OCR](https://arxiv.org/abs/2601.14251v1) | document OCR VLM / large-scale page pretraining and GRPO refinement |
 | 2026-01-20 | [VoiceSculptor: Your Voice, Designed By You](https://arxiv.org/abs/2601.10629v2) | audio / speech model |
 | 2026-01-20 | [Logics-STEM: Empowering LLM Reasoning via Failure-Driven Post-Training and Document Knowledge Enhancement](https://arxiv.org/abs/2601.01562v3) | STEM reasoning LLM / failure-driven post-training |
 | 2026-01-19 | [Typhoon ASR Real-time: FastConformer-Transducer for Thai Automatic Speech Recognition](https://arxiv.org/abs/2601.13044v1) | audio / speech model |
@@ -1247,8 +1296,10 @@ covering LLMs, multimodal, speech, video, robotics and training infrastructure.
 | 2026-01-19 | [Qwen3-VL-Embedding and Qwen3-VL-Reranker: A Unified Framework for State-of-the-Art Multimodal Retrieval and Ranking](https://arxiv.org/abs/2601.04720v2) | multimodal retrieval / embedding and reranking |
 | 2026-01-19 | [TranslateGemma Technical Report](https://arxiv.org/abs/2601.09012v3) | multimodal / VLM |
 | 2026-01-18 | [QianfanHuijin Technical Report: A Novel Multi-Stage Training Paradigm for Finance Industrial LLMs](https://arxiv.org/abs/2512.24314v2) | finance domain LLM |
+| 2026-01-17 | [SolarGPT-QA: A Domain-Adaptive Large Language Model for Educational Question Answering in Space Weather and Heliophysics](https://arxiv.org/abs/2601.12131v1) | heliophysics LLM / domain-adaptive pretraining and educational QA fine-tuning |
 | 2026-01-17 | [MuseAgent-1: Interactive Grounded Multimodal Understanding of Music Scores and Performance Audio](https://arxiv.org/abs/2601.11968v1) | music-score/audio multimodal agent |
 | 2026-01-17 | [openPangu-VL-7B: A Multi-Modal Large Language Model Designed and Optimized for Ascend NPUs](https://huggingface.co/FreedomIntelligence/openPangu-VL-7B/blob/1688f96fa70952f5a3d5d57af9410b4f8eca8d0a/doc/technical_report.pdf) | multimodal LLM / pretraining, post-training and Ascend infrastructure |
+| 2026-01-15 | [BYOL: Bring Your Own Language Into LLMs](https://arxiv.org/abs/2601.10804v1) | low-resource LLM adaptation / bilingual continual pretraining and two-epoch instruction SFT |
 | 2026-01-15 | [STEP3-VL-10B Technical Report](https://arxiv.org/abs/2601.09668v2) | multimodal / VLM |
 | 2026-01-15 | [MoST: Mixing Speech and Text with Modality-Aware Mixture of Experts](https://arxiv.org/abs/2601.10272v1) | speech-text MoE LLM / ASR-TTS modality adaptation and speech-text instruction tuning |
 | 2026-01-15 | [The Llama 4 Herd: Architecture, Training, Evaluation, and Deployment Notes](https://arxiv.org/abs/2601.11659v1) | multimodal MoE LLM family / pretraining, long-context mid-training, lightweight SFT, online RL and DPO |
@@ -1276,6 +1327,7 @@ covering LLMs, multimodal, speech, video, robotics and training infrastructure.
 | 2026-01-07 | [HONEYBEE: Efficient Role-based Access Control for Vector Databases via Dynamic Partitioning[Technical Report]](https://arxiv.org/abs/2505.01538v3) | LLM RAG inference infrastructure / RBAC-aware vector-search partitioning |
 | 2026-01-06 | [MMFormalizer: Multimodal Autoformalization in the Wild](https://arxiv.org/abs/2601.03017v1) | multimodal formalization |
 | 2026-01-06 | [DoPE: Denoising Rotary Position Embedding](https://arxiv.org/abs/2511.09146v2) | LLM architecture / RoPE |
+| 2026-01-05 | [MDAgent2: Large Language Model for Code Generation and Knowledge Q&A in Molecular Dynamics](https://arxiv.org/abs/2601.02075v1) | molecular dynamics LLM / domain continued pretraining and instruction tuning for simulation tasks |
 | 2026-01-05 | [HyperCLOVA X 8B Omni](https://arxiv.org/abs/2601.01792v1) | multimodal / omni LLM |
 | 2026-01-05 | [Context-aware Decoding Reduces Hallucination in Query-focused Summarization](https://arxiv.org/abs/2312.14335v3) | RAG / hallucination reduction |
 | 2026-01-05 | [Falcon-H1R: Pushing the Reasoning Frontiers with a Hybrid Model for Efficient Test-Time Scaling](https://arxiv.org/abs/2601.02346v1) | reasoning LLM / SFT and RL |
